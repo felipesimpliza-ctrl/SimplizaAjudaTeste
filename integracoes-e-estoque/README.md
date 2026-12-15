@@ -1,2 +1,2 @@
-# Integrações e estoque
+# 🔌 Integrações e estoque
 

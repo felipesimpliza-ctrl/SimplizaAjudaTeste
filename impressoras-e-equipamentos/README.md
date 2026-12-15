@@ -1,2 +1,2 @@
-# Impressoras e equipamentos
+# 🖨️ Impressoras e equipamentos
 

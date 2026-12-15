@@ -4,7 +4,7 @@ description: >-
   a operação da sua equipe quanto a experiência de compra dos seus clientes.
 ---
 
-# 🛒 Cardápio e Produtos
+# 🍔 Cardápio e Produtos
 
 
 

@@ -1,2 +1,2 @@
-# Caixa e financeiro
+# 💰 Caixa e financeiro
 
