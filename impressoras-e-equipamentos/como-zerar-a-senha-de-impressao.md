@@ -1,8 +1,8 @@
 # Como zerar a senha de impressão
 
-Zerar a senha de impressão é reiniciar a numeração da senha que sai impressa nos pedidos, para o próximo pedido voltar ao número inicial em vez de continuar a contagem do dia anterior. Esta página explica o que conferir antes e como pedir o zeramento do jeito certo.
+**Exemplo usado neste guia:** no fim do expediente a última senha impressa foi a de número alto, e no dia seguinte você quer que a contagem recomece do início para não confundir a equipe e os clientes.
 
-> **Exemplo usado neste guia:** no fim do expediente a última senha impressa foi a de número alto, e no dia seguinte você quer que a contagem recomece do início para não confundir a equipe e os clientes.
+Zerar a senha de impressão é reiniciar a numeração da senha que sai impressa nos pedidos, para o próximo pedido voltar ao número inicial em vez de continuar a contagem do dia anterior. Esta página explica o que conferir antes e como zerar pelo botão Zera Senha, nas Configurações do PDV.
 
 ## Antes de começar
 
@@ -18,10 +18,11 @@ Não tente zerar a numeração excluindo vendas, apagando pedidos ou desinstalan
 
 1. Confira a última senha impressa e anote o número e o local da impressora.
 2. Confira se não há pedido em aberto aguardando chamada pela senha. Se houver, termine ou entregue esses pedidos antes de zerar.
-3. Fale com o suporte do Simpliza pelo WhatsApp **(44) 99134-3810** ou pelo e-mail **contato@simpliza.com.br** e peça para zerar a senha de impressão.
-4. Na mensagem, já informe o CNPJ ou CPF do cadastro, a última senha impressa, em qual impressora ela sai e para qual número você quer que a contagem volte.
-5. Siga a orientação do suporte na hora do zeramento e, se ele pedir acesso remoto, use o AnyDesk só com o código passado ao suporte oficial: [Como instalar o AnyDesk para suporte](como-instalar-o-anydesk-para-suporte.md).
+3. Abra o PDV e clique em **Configurações**.
+4. Na tela de Configurações, clique no **botão vermelho Zera Senha**.
+5. Confirme a operação quando o sistema pedir.
 6. Depois do zeramento, faça uma venda ou um pedido de teste e confira a senha impressa antes de abrir para os clientes.
+7. Se a senha de teste não voltar ao número inicial, não repita o zeramento no meio do movimento: anote o número impresso e fale com o suporte.
 
 {% hint style="info" %}
 O zeramento não é feito no cadastro da impressora. Em **Configurações > impressoras** você cadastra nome, tamanho do papel e produtos vinculados, mas não a numeração da senha. Veja [Como instalar a impressora](como-instalar-a-impressora.md).
@@ -29,22 +30,24 @@ O zeramento não é feito no cadastro da impressora. Em **Configurações > impr
 
 ## Como saber que deu certo
 
-1. O pedido de teste imprime a senha no número inicial combinado, e não na sequência do número anterior.
+1. O pedido de teste imprime a senha no número inicial da contagem, e não na sequência do número anterior.
 2. O pedido seguinte continua a contagem a partir desse número, sem repetir senha de pedido ainda em aberto.
 3. A impressão continua saindo na impressora certa, no caixa ou na produção.
 
 ## Se não funcionar
 
-* **A senha continuou a contagem antiga:** confira se o pedido de teste foi feito depois do zeramento e na mesma impressora informada ao suporte. Se continuar, envie ao suporte um print ou foto da senha impressa com o número e o horário.
-* **Dois pedidos saíram com a mesma senha:** provavelmente o zeramento foi feito com pedido em aberto. Não zere de novo no meio do movimento: anote os números repetidos, avise a equipe para conferir pelo nome do cliente e fale com o suporte fora do pico.
+* **A senha não voltou ao número inicial**: confira se você zerou no PDV certo  e se o pedido de teste saiu na mesma impressora em que você clicou em Zera Senha. Se continuar, envie ao **suporte um print ou foto da senha impressa com o número e o horário.**
+* **Dois pedidos saíram com a mesma senha:** provavelmente o zeramento foi feito com pedido em aberto.  Não zere de novo no meio do movimento: anote os dois pedidos e só zere de novo **quando não houver pedido em aberto.**
 * **A senha não sai mais impressa:** o problema pode ser a impressora ou o Simprinter, e não a numeração. Veja [A impressora não imprime](impressora-nao-imprime.md).
 * **Você queria trocar a senha de acesso ou de exclusão:** isso é outra configuração, nos dados da empresa e nos usuários. Veja [Como configurar a empresa](../comece-aqui/como-configurar-a-empresa.md) e [Como cadastrar usuários e permissões](../comece-aqui/como-cadastrar-usuarios-e-permissoes.md).
 
 ## Quando chamar o suporte
 
-O zeramento da senha de impressão é feito com a ajuda do suporte. Fale pelo WhatsApp **(44) 99134-3810** ou pelo e-mail **contato@simpliza.com.br**, de preferência fora do horário de pico, já enviando CNPJ ou CPF do cadastro, última senha impressa, local da impressora e número para o qual a contagem deve voltar. Não envie sua senha de acesso. Veja também [Como falar com o suporte](../comece-aqui/como-falar-com-o-suporte.md).
+Fale com o suporte pelo WhatsApp (44) 99134-3810 ou pelo e-mail contato@simpliza.com.br se o botão Zera Senha não aparecer nas Configurações do PDV, se a senha não voltar ao número inicial mesmo depois do zeramento, ou se a impressão parar depois do teste. Não envie sua senha de acesso. Veja também[ Como falar com o suporte.](../comece-aqui/como-falar-com-o-suporte.md)
 
 ## Próximos passos
+
+
 
 * [Como instalar a impressora](como-instalar-a-impressora.md)
 * [Como configurar impressoras Elgin, Taicon, Bematech e Epson](como-configurar-impressoras-elgin-taicon-bematech-e-epson.md)
