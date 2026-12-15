@@ -7,12 +7,12 @@ Adicional é o item extra que o cliente pode acrescentar ao pedido, como bacon e
 ## Antes de começar
 
 * Você precisa entrar com o **usuário administrador** do Simpliza.
-* A **categoria** em que o adicional será oferecido já precisa estar cadastrada. Se ainda não cadastrou categorias e produtos, faça isso primeiro: [Como cadastrar produtos e categorias](/broken/pages/8362830daf724aa1b9f55e7a0bd370cf4b52373a).
+* A **categoria** em que o adicional será oferecido já precisa estar cadastrada. Se ainda não cadastrou categorias e produtos, faça isso primeiro: [Como cadastrar produtos e categorias](como-cadastrar-produtos-e-categorias.md).
 * Separe o **nome** e o **preço** do adicional.
 * Se o adicional consome algum insumo, saiba qual é: o formulário tem o campo **Selecione os insumos**. Esse campo pode ficar vazio se você não for vincular insumo.
 
 {% hint style="info" %}
-**Adicional não é o mesmo que etapa.** O adicional é o item extra cadastrado aqui. A etapa é a pergunta de escolha dentro de um produto, como "Quer algum adicional?", e usa adicionais já cadastrados como opções. Para o cliente escolher o adicional dentro do produto, cadastre o adicional e depois inclua ele em uma etapa: [Como cadastrar etapas](/broken/pages/757b0fe16a369111de77434d779e937d69151e4b).
+**Adicional não é o mesmo que etapa.** O adicional é o item extra cadastrado aqui. A etapa é a pergunta de escolha dentro de um produto, como "Quer algum adicional?", e usa adicionais já cadastrados como opções. Para o cliente escolher o adicional dentro do produto, cadastre o adicional e depois inclua ele em uma etapa: [Como cadastrar etapas](como-cadastrar-etapas.md).
 {% endhint %}
 
 ## Passo a passo
@@ -58,7 +58,7 @@ Quando aparecer a mensagem **"Adicional cadastrado com sucesso!"**, o cadastro f
 <figure><img src="../.gitbook/assets/adicional-teste-sucesso (1).png" alt=""><figcaption></figcaption></figure>
 
 1. Confira o adicional na lista em **Cardápio > Adicionais**, com nome e valor certos.
-2. Inclua o adicional como opção de uma etapa do produto, seguindo [Como cadastrar etapas](/broken/pages/757b0fe16a369111de77434d779e937d69151e4b).
+2. Inclua o adicional como opção de uma etapa do produto, seguindo [Como cadastrar etapas](como-cadastrar-etapas.md).
 3. Para testar no PDV, abra o caixa e, no **Balcão**, selecione o produto. A etapa deve aparecer com o adicional e o preço dele; ao selecionar, o valor entra no total do item.
 
 ## Quer mudar a ordem dos adicionais?
@@ -85,9 +85,9 @@ Se mesmo assim o adicional não aparecer, fale com o suporte e já envie um prin
 
 ## Próximos passos
 
-* [Como cadastrar etapas](/broken/pages/757b0fe16a369111de77434d779e937d69151e4b)
-* [Como cadastrar observações](/broken/pages/d200f2a6d4ce98d216255dc670fde8948f8b4513)
-* [Como ordenar categorias, itens e adicionais](/broken/pages/dde62c8f4ce5ef41c43415b4d0065b8829f82122)
+* [Como cadastrar etapas](como-cadastrar-etapas.md)
+* [Como cadastrar observações](como-cadastrar-observacoes.md)
+* [Como ordenar categorias, itens e adicionais](como-ordenar-categorias-itens-e-adicionais.md)
 
 ***
 

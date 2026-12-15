@@ -6,8 +6,8 @@ A venda no balcão é o pedido lançado direto no caixa, sem comanda, mesa ou en
 
 ## Antes de começar
 
-* Os produtos já precisam estar cadastrados: [Como cadastrar produtos e categorias](/broken/pages/9e047a8d01d13c8907d7207e4b0f9dd0cbc4289f).
-* Se o produto tem adicionais ou observações como opção de escolha, a etapa já precisa estar criada: [Como cadastrar etapas](/broken/pages/fcb4670d7aa0d5db4fa568caf7fe5d3478178db4).
+* Os produtos já precisam estar cadastrados: [Como cadastrar produtos e categorias](../cardapioeprodutos/como-cadastrar-produtos-e-categorias.md).
+* Se o produto tem adicionais ou observações como opção de escolha, a etapa já precisa estar criada: [Como cadastrar etapas](../cardapioeprodutos/como-cadastrar-etapas.md).
 * Identificar o cliente é opcional na venda no balcão.
 
 ## Passo a passo
@@ -62,7 +62,7 @@ A lixeira **Excluir pedido** pode não limpar o pedido sozinha. Se ela não limp
 
 ### 7. Confira o total e clique em PAGAR
 
-Confira os itens e o **Total** no painel e clique em **PAGAR** para abrir a tela de pagamento: [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94). Ao confirmar o pagamento, a venda é finalizada e a tela volta limpa para o próximo pedido, sem mensagem de confirmação.
+Confira os itens e o **Total** no painel e clique em **PAGAR** para abrir a tela de pagamento: [Como receber o pagamento](como-receber-o-pagamento.md). Ao confirmar o pagamento, a venda é finalizada e a tela volta limpa para o próximo pedido, sem mensagem de confirmação.
 
 ## Como saber que deu certo
 
@@ -76,8 +76,8 @@ Confira os itens e o **Total** no painel e clique em **PAGAR** para abrir a tela
 Confira, nesta ordem:
 
 * **Não aparece produto nenhum?** O caixa precisa estar aberto. Volte e clique em **Abrir o caixa**.
-* **O produto não está na categoria?** Use a busca pelo nome ou pelo código. Se não encontrar, confira o cadastro e a disponibilidade do produto: [Como cadastrar produtos e categorias](/broken/pages/9e047a8d01d13c8907d7207e4b0f9dd0cbc4289f).
-* **A etapa não abriu?** A etapa é criada na edição do produto. Confira em [Como cadastrar etapas](/broken/pages/fcb4670d7aa0d5db4fa568caf7fe5d3478178db4).
+* **O produto não está na categoria?** Use a busca pelo nome ou pelo código. Se não encontrar, confira o cadastro e a disponibilidade do produto: [Como cadastrar produtos e categorias](../cardapioeprodutos/como-cadastrar-produtos-e-categorias.md).
+* **A etapa não abriu?** A etapa é criada na edição do produto. Confira em [Como cadastrar etapas](../cardapioeprodutos/como-cadastrar-etapas.md).
 * **O pedido não limpa na lixeira?** Exclua item a item, clicando no item e em **Excluir**.
 * **O total apareceu estranho?** Confira o valor na tela de pagamento, em **Valor total do pedido** e **Valor em aberto**, antes de receber.
 
@@ -85,10 +85,10 @@ Se mesmo assim não resolver, fale com o suporte e já envie um print da tela do
 
 ## Próximos passos
 
-* [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94)
-* [Como usar comanda](/broken/pages/18db51766ba1e74801720066c482b042d707265f)
-* [Como usar mesa](/broken/pages/934bd2d4cd475998f5b1b96d7afbc8ba0e9db1c8)
-* [Como fazer um pedido delivery](/broken/pages/1e57a5bb70221e812bd7c0fd2672a0aa4b85f345)
+* [Como receber o pagamento](como-receber-o-pagamento.md)
+* [Como usar comanda](como-usar-comanda.md)
+* [Como usar mesa](como-usar-mesa.md)
+* [Como fazer um pedido delivery](como-fazer-pedido-delivery.md)
 
 ***
 

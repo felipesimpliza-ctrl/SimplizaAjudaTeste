@@ -7,15 +7,15 @@ Observação é o recado que acompanha o pedido, como "sem cebola", "ponto da ca
 ## Antes de começar
 
 * Você precisa entrar com o **usuário administrador** do Simpliza.
-* A **categoria** em que a observação será oferecida já precisa estar cadastrada. Se ainda não cadastrou categorias e produtos, faça isso primeiro: [Como cadastrar produtos e categorias](/broken/pages/8362830daf724aa1b9f55e7a0bd370cf4b52373a).
+* A **categoria** em que a observação será oferecida já precisa estar cadastrada. Se ainda não cadastrou categorias e produtos, faça isso primeiro: [Como cadastrar produtos e categorias](como-cadastrar-produtos-e-categorias.md).
 * Escreva a observação do jeito que a sua equipe precisa ler no pedido: curta e direta. Exemplo: `Sem cebola`.
 
 {% hint style="warning" %}
-**Cadastrar a observação não cria a pergunta de escolha.** Para o cliente poder escolher a observação dentro de um produto, inclua ela como opção em uma etapa desse produto: [Como cadastrar etapas](/broken/pages/757b0fe16a369111de77434d779e937d69151e4b).
+**Cadastrar a observação não cria a pergunta de escolha.** Para o cliente poder escolher a observação dentro de um produto, inclua ela como opção em uma etapa desse produto: [Como cadastrar etapas](como-cadastrar-etapas.md).
 {% endhint %}
 
 {% hint style="info" %}
-**Observação não é adicional.** O [adicional](/broken/pages/12240f9578d774ac5099090cb2c4530074b2200a) é um item extra com preço, como bacon extra. A observação é um recado de preparo e o cadastro dela não tem campo de preço. Os dois podem ser opções dentro da mesma etapa.
+**Observação não é adicional.** O [adicional](como-cadastrar-adicionais.md) é um item extra com preço, como bacon extra. A observação é um recado de preparo e o cadastro dela não tem campo de preço. Os dois podem ser opções dentro da mesma etapa.
 {% endhint %}
 
 ## Passo a passo
@@ -53,7 +53,7 @@ Quando aparecer a mensagem **"Observação cadastrada com sucesso!"**, o cadastr
 <figure><img src="../.gitbook/assets/observacao-teste-sucesso (1).png" alt=""><figcaption></figcaption></figure>
 
 1. Confira a observação na lista em **Cardápio > Observações**, com o texto certo.
-2. Inclua a observação como opção de uma etapa do produto, seguindo [Como cadastrar etapas](/broken/pages/757b0fe16a369111de77434d779e937d69151e4b).
+2. Inclua a observação como opção de uma etapa do produto, seguindo [Como cadastrar etapas](como-cadastrar-etapas.md).
 3. Para testar no PDV, abra o caixa e, no **Balcão**, selecione o produto. Na etapa, a observação aparece como opção sem valor; ao selecionar, ela entra como linha do pedido.
 
 No PDV também existe um campo livre de **Observações** no pedido, para recado digitado na hora. Ele é diferente da observação cadastrada aqui, que vira opção de escolha na etapa.
@@ -71,9 +71,9 @@ Se mesmo assim a observação não aparecer, fale com o suporte e já envie um p
 
 ## Próximos passos
 
-* [Como cadastrar etapas](/broken/pages/757b0fe16a369111de77434d779e937d69151e4b)
-* [Como cadastrar adicionais](/broken/pages/12240f9578d774ac5099090cb2c4530074b2200a)
-* [Como cadastrar produtos e categorias](/broken/pages/8362830daf724aa1b9f55e7a0bd370cf4b52373a)
+* [Como cadastrar etapas](como-cadastrar-etapas.md)
+* [Como cadastrar adicionais](como-cadastrar-adicionais.md)
+* [Como cadastrar produtos e categorias](como-cadastrar-produtos-e-categorias.md)
 
 ***
 

@@ -8,7 +8,7 @@ Pizza no Simpliza não é um produto comum: ela tem **tamanhos**, cada tamanho t
 
 * Você precisa entrar com o **usuário administrador** do Simpliza.
 * Defina antes: os **tamanhos** que você vende, a **quantidade de sabores** de cada tamanho, os **sabores** e o **preço de cada sabor em cada tamanho**.
-* Bordas e massas vêm depois dos tamanhos, porque são vinculadas a eles e têm preço por tamanho: [Como cadastrar bordas e massas](/broken/pages/04cdae6a1848fde4793243f9830d6b0946723681).
+* Bordas e massas vêm depois dos tamanhos, porque são vinculadas a eles e têm preço por tamanho: [Como cadastrar bordas e massas](como-cadastrar-bordas-e-massas.md).
 
 {% hint style="info" %}
 **A ordem importa: categoria de pizza, tamanhos, sabores.** Sem uma categoria marcada como **item pizza**, o cadastro de tamanho não abre. E o tamanho precisa existir antes do sabor, porque o preço do sabor é preenchido por tamanho.
@@ -89,7 +89,7 @@ Confira as três partes e depois teste no PDV:
 3. Em **Cardápio > Produtos**, clique na categoria de pizza e confira os sabores na lista.
 4. No PDV, abra o caixa e, no **Balcão**, clique na categoria **Pizza**. O montador pede nesta ordem: **Tamanho e quantidade**, **Categoria da Pizza**, **Sabores da pizza**, observações da pizza e o botão **Bordas & Massas**. A categoria só aparece para escolher depois que você escolhe o tamanho. Ao escolher o sabor, o botão **Monte sua pizza** vira o botão de lançar com o valor, por exemplo **Lançar R$50.00**.
 
-Depois, cadastre bordas e massas vinculadas aos tamanhos em [Como cadastrar bordas e massas](/broken/pages/04cdae6a1848fde4793243f9830d6b0946723681).
+Depois, cadastre bordas e massas vinculadas aos tamanhos em [Como cadastrar bordas e massas](como-cadastrar-bordas-e-massas.md).
 
 <figure><img src="../.gitbook/assets/pdv-montador-pizza (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -107,9 +107,9 @@ Se mesmo assim a pizza não ficar como você vende, fale com o suporte e já env
 
 ## Próximos passos
 
-* [Como cadastrar bordas e massas](/broken/pages/04cdae6a1848fde4793243f9830d6b0946723681)
-* [Como cadastrar adicionais](/broken/pages/ac7e9bc990c54ab009f482852f90a079f3174d9b)
-* [Como ordenar categorias, itens e adicionais](/broken/pages/81a75fe5efaabffef4b8f88a91347e2f7345b2e1)
+* [Como cadastrar bordas e massas](como-cadastrar-bordas-e-massas.md)
+* [Como cadastrar adicionais](como-cadastrar-adicionais.md)
+* [Como ordenar categorias, itens e adicionais](como-ordenar-categorias-itens-e-adicionais.md)
 
 ***
 

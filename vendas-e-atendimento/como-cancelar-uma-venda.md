@@ -6,7 +6,7 @@ O cancelamento é para venda já finalizada e paga que precisa ser anulada, por 
 
 ## Antes de começar
 
-* Só dá para cancelar venda **finalizada**. Item errado em pedido ainda aberto se resolve excluindo o item: [Como fazer uma venda no balcão](/broken/pages/4707bedf9b773c40925072fa743c118847cbeec1).
+* Só dá para cancelar venda **finalizada**. Item errado em pedido ainda aberto se resolve excluindo o item: [Como fazer uma venda no balcão](como-fazer-venda-no-balcao.md).
 * Saiba qual é a venda: data, valor e forma de pagamento ajudam a achar na lista.
 * Pense no **motivo do cancelamento**: ele é pedido na tela.
 
@@ -61,10 +61,10 @@ Se mesmo assim não resolver, fale com o suporte e já envie um print da venda n
 
 ## Próximos passos
 
-* [Como fazer uma venda no balcão](/broken/pages/4707bedf9b773c40925072fa743c118847cbeec1)
-* [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94)
-* [Como usar comanda](/broken/pages/18db51766ba1e74801720066c482b042d707265f)
-* [Como usar mesa](/broken/pages/934bd2d4cd475998f5b1b96d7afbc8ba0e9db1c8)
+* [Como fazer uma venda no balcão](como-fazer-venda-no-balcao.md)
+* [Como receber o pagamento](como-receber-o-pagamento.md)
+* [Como usar comanda](como-usar-comanda.md)
+* [Como usar mesa](como-usar-mesa.md)
 
 ***
 

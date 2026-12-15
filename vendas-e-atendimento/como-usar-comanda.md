@@ -6,7 +6,7 @@ A comanda é o pedido aberto no nome do cliente, para ele consumir e pagar no fi
 
 ## Antes de começar
 
-* O caixa precisa estar aberto e os produtos cadastrados: [Como cadastrar produtos e categorias](/broken/pages/9e047a8d01d13c8907d7207e4b0f9dd0cbc4289f).
+* O caixa precisa estar aberto e os produtos cadastrados: [Como cadastrar produtos e categorias](../cardapioeprodutos/como-cadastrar-produtos-e-categorias.md).
 * Tenha o nome do cliente para identificar a comanda.
 
 ## Passo a passo
@@ -28,7 +28,7 @@ Clique em **Nova Comanda**. Na janela que abre, identifique o cliente:
 
 ### 3. Lance os itens
 
-A comanda abre na tela de lançamento, com **Categorias** e **Itens** como no balcão. Clique na categoria e no produto para lançar. Se o produto tiver etapa, responda a pergunta e clique em **Finalizar** para confirmar o item: [Como fazer uma venda no balcão](/broken/pages/4707bedf9b773c40925072fa743c118847cbeec1).
+A comanda abre na tela de lançamento, com **Categorias** e **Itens** como no balcão. Clique na categoria e no produto para lançar. Se o produto tiver etapa, responda a pergunta e clique em **Finalizar** para confirmar o item: [Como fazer uma venda no balcão](como-fazer-venda-no-balcao.md).
 
 No painel da comanda ficam o nome do cliente, **Total dos itens**, **Total a pagar** e os botões **Conta**, **Transferência**, **Vincular**, **Imprimir** e **PAGAR**.
 
@@ -44,10 +44,10 @@ A comanda fica aberta na lista em **Comanda**. Para lançar mais itens, abra a c
 
 ### 5. Feche a conta
 
-Quando o cliente for pagar, abra a comanda e confira os itens e o **Total a pagar**. Se ele quiser ver a conta antes, use o botão **Conta** — é lá também que fica a taxa de serviço: [Como cobrar taxa de serviço](/broken/pages/11ad3fdeaad7a1eb8f7f967e8b3d7cb4c0d00e5e). Depois clique em **PAGAR** e receba como em [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94). Comanda paga sai da lista de comandas abertas.
+Quando o cliente for pagar, abra a comanda e confira os itens e o **Total a pagar**. Se ele quiser ver a conta antes, use o botão **Conta** — é lá também que fica a taxa de serviço: [Como cobrar taxa de serviço](como-cobrar-taxa-de-servico.md). Depois clique em **PAGAR** e receba como em [Como receber o pagamento](como-receber-o-pagamento.md). Comanda paga sai da lista de comandas abertas.
 
 {% hint style="warning" %}
-Comanda fechada e paga não reabre e some da lista. Se precisar corrigir uma comanda já paga, o caminho é [cancelar a venda](/broken/pages/69a77b251a15214365d270e7a66121dd19813d9b) e lançar tudo de novo. Confira os itens antes de fechar.
+Comanda fechada e paga não reabre e some da lista. Se precisar corrigir uma comanda já paga, o caminho é [cancelar a venda](como-cancelar-uma-venda.md) e lançar tudo de novo. Confira os itens antes de fechar.
 {% endhint %}
 
 ## Como saber que deu certo
@@ -64,15 +64,15 @@ Confira, nesta ordem:
 * **Abriu uma comanda errada ou zerada?** A lixeira não exclui a comanda zerada: ela continua aberta na lista. Evite criar comanda sem cliente de verdade e, se acontecer, deixe-a zerada e abra a comanda certa com o nome do cliente.
 * **O item novo não chegou na produção?** Item com letras em preto ainda não foi enviado. Envie pelo botão da impressora.
 * **Não acha a comanda do cliente?** Use a busca **Procurar pedido** na tela **Clientes Comanda**.
-* **Precisa juntar a comanda com uma mesa?** Use o botão **Vincular** da comanda ou os **Vínculos** da mesa: [Como usar mesa](/broken/pages/934bd2d4cd475998f5b1b96d7afbc8ba0e9db1c8).
+* **Precisa juntar a comanda com uma mesa?** Use o botão **Vincular** da comanda ou os **Vínculos** da mesa: [Como usar mesa](como-usar-mesa.md).
 
 Se mesmo assim não resolver, fale com o suporte e já envie um print da tela da comanda aberta. Isso agiliza muito a análise. Não envie sua senha.
 
 ## Próximos passos
 
-* [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94)
-* [Como usar mesa](/broken/pages/934bd2d4cd475998f5b1b96d7afbc8ba0e9db1c8)
-* [Como fazer uma venda no balcão](/broken/pages/4707bedf9b773c40925072fa743c118847cbeec1)
+* [Como receber o pagamento](como-receber-o-pagamento.md)
+* [Como usar mesa](como-usar-mesa.md)
+* [Como fazer uma venda no balcão](como-fazer-venda-no-balcao.md)
 
 ***
 

@@ -7,7 +7,7 @@ Borda é o recheio ou acabamento da borda da pizza, como borda de catupiry. Mass
 ## Antes de começar
 
 * Você precisa entrar com o **usuário administrador** do Simpliza.
-* A **categoria de pizza** e os **tamanhos** já precisam estar cadastrados, porque no cadastro da borda e da massa você marca os tamanhos e preenche o preço ao lado de cada um. Se ainda não cadastrou, comece por [Como cadastrar pizza](/broken/pages/4821deabc8fe23b43fb4890c1e4b11f3af3ec56c).
+* A **categoria de pizza** e os **tamanhos** já precisam estar cadastrados, porque no cadastro da borda e da massa você marca os tamanhos e preenche o preço ao lado de cada um. Se ainda não cadastrou, comece por [Como cadastrar pizza](como-cadastrar-pizza.md).
 * Faça a lista das **bordas** e **massas** que você oferece, em quais **tamanhos** cada uma pode ser escolhida e qual é o **preço em cada tamanho**.
 
 {% hint style="info" %}
@@ -30,7 +30,7 @@ No formulário **Cadastrar Borda**, preencha:
 * **Site | cardápio digital/QRCode:** seleção única de disponibilidade. Não deixe em "selecionar": escolha **Disponível** ou **Indisponível**.
 * **Selecione os tamanhos que esta borda será adicionada:** marque cada tamanho em que essa borda pode ser escolhida e preencha o **preço ao lado do tamanho**. Exemplo: marque **Grande** e preencha `8,00`. Se a borda não tem valor adicional em um tamanho, deixe o preço daquele tamanho vazio.
 
-Se nenhum tamanho aparecer para marcar, os tamanhos ainda não foram cadastrados: cadastre a categoria de pizza e os tamanhos primeiro em [Como cadastrar pizza](/broken/pages/4821deabc8fe23b43fb4890c1e4b11f3af3ec56c).
+Se nenhum tamanho aparecer para marcar, os tamanhos ainda não foram cadastrados: cadastre a categoria de pizza e os tamanhos primeiro em [Como cadastrar pizza](como-cadastrar-pizza.md).
 
 Confira nome, disponibilidade, tamanhos e preços e clique em **cadastrar**. Quando aparecer **"Borda cadastrada com sucesso!"**, a borda foi criada. Repita para cada borda que você oferece.
 
@@ -75,9 +75,9 @@ Se mesmo assim você não encontrar a borda ou a massa, fale com o suporte e já
 
 ## Próximos passos
 
-* [Como cadastrar pizza](/broken/pages/4821deabc8fe23b43fb4890c1e4b11f3af3ec56c)
-* [Como cadastrar adicionais](/broken/pages/ac7e9bc990c54ab009f482852f90a079f3174d9b)
-* [Como ordenar categorias, itens e adicionais](/broken/pages/81a75fe5efaabffef4b8f88a91347e2f7345b2e1)
+* [Como cadastrar pizza](como-cadastrar-pizza.md)
+* [Como cadastrar adicionais](como-cadastrar-adicionais.md)
+* [Como ordenar categorias, itens e adicionais](como-ordenar-categorias-itens-e-adicionais.md)
 
 ***
 

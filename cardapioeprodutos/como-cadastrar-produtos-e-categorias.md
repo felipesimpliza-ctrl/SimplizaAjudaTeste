@@ -13,7 +13,7 @@ Categoria é o grupo que organiza o seu cardápio, como Lanches, Pizzas ou Bebid
 * Saiba qual **impressora** deve imprimir o produto. Esse campo é obrigatório no cadastro; se o produto não deve imprimir, a opção é **Não imprimir**.
 
 {% hint style="info" %}
-**A ordem de cadastro importa.** Cadastre as categorias, depois os produtos e só então os [adicionais](/broken/pages/12240f9578d774ac5099090cb2c4530074b2200a), as [observações](/broken/pages/d200f2a6d4ce98d216255dc670fde8948f8b4513) e as [etapas](/broken/pages/757b0fe16a369111de77434d779e937d69151e4b). Assim, quando você montar as escolhas do cliente, tudo o que elas usam já existe.
+**A ordem de cadastro importa.** Cadastre as categorias, depois os produtos e só então os [adicionais](como-cadastrar-adicionais.md), as [observações](como-cadastrar-observacoes.md) e as [etapas](como-cadastrar-etapas.md). Assim, quando você montar as escolhas do cliente, tudo o que elas usam já existe.
 {% endhint %}
 
 ## Passo a passo
@@ -31,7 +31,7 @@ No menu, clique em **Cardápio** e depois em **Categorias**. Clique em **+ cadas
 No formulário **Cadastrar categoria**, preencha cada campo:
 
 * **Nome:** como a categoria vai aparecer no seu cardápio. Exemplo: `Lanches`. Esse campo é obrigatório.
-* **Item pizza:** deixe desmarcado para uma categoria comum. Marque somente na categoria de pizza: veja [Como cadastrar pizza](/broken/pages/54361fe73f2fadede7380652f64bb3b60987cd22).
+* **Item pizza:** deixe desmarcado para uma categoria comum. Marque somente na categoria de pizza: veja [Como cadastrar pizza](como-cadastrar-pizza.md).
 * **Site | cardápio digital**, **Qrcode mesa**, **Tablet** e **Garçom:** são quatro seleções separadas. Em cada uma, não deixe em "selecionar": escolha **Disponível** ou **Indisponível** para aquele meio.
 * **Escolha a cor da fonte** e **Escolha a cor de fundo:** cores da categoria. Os padrões são fonte `#000000` e fundo `#e6f5ff`. Para voltar aos padrões, clique em **Resetar padrão**.
 
@@ -83,7 +83,7 @@ Quando aparecer **"Produto cadastrado com sucesso!"**, o produto foi criado. Na 
 
 Na lista em **Cardápio > Produtos**, cada item tem **editar**, **duplicar**, **desativar** e **excluir**. Como explica a ajuda da própria tela, ao **desativar**, o item deixa de aparecer no PDV e no site de pedidos, mas continua cadastrado no sistema.
 
-É também na **edição** do produto comum que fica o botão para criar etapa de escolha: veja [Como cadastrar etapas](/broken/pages/757b0fe16a369111de77434d779e937d69151e4b).
+É também na **edição** do produto comum que fica o botão para criar etapa de escolha: veja [Como cadastrar etapas](como-cadastrar-etapas.md).
 
 ## Se o produto não aparecer ou não salvar
 
@@ -99,10 +99,10 @@ Se mesmo assim o produto não aparecer, fale com o suporte e já envie um print 
 
 ## Próximos passos
 
-* [Como cadastrar adicionais](/broken/pages/12240f9578d774ac5099090cb2c4530074b2200a)
-* [Como cadastrar observações](/broken/pages/d200f2a6d4ce98d216255dc670fde8948f8b4513)
-* [Como cadastrar etapas](/broken/pages/757b0fe16a369111de77434d779e937d69151e4b)
-* [Como ordenar categorias, itens e adicionais](/broken/pages/dde62c8f4ce5ef41c43415b4d0065b8829f82122)
+* [Como cadastrar adicionais](como-cadastrar-adicionais.md)
+* [Como cadastrar observações](como-cadastrar-observacoes.md)
+* [Como cadastrar etapas](como-cadastrar-etapas.md)
+* [Como ordenar categorias, itens e adicionais](como-ordenar-categorias-itens-e-adicionais.md)
 
 ***
 

@@ -7,7 +7,7 @@ Ordenar é definir a posição das categorias, dos itens e dos adicionais nas li
 ## Antes de começar
 
 * Você precisa entrar com o **usuário administrador** do Simpliza.
-* As categorias, os produtos e os adicionais já precisam estar cadastrados. Se ainda não cadastrou, comece por [Como cadastrar produtos e categorias](/broken/pages/3829a46fbb62224fd182ae929616d343d4d584c4) e [Como cadastrar adicionais](/broken/pages/ac7e9bc990c54ab009f482852f90a079f3174d9b).
+* As categorias, os produtos e os adicionais já precisam estar cadastrados. Se ainda não cadastrou, comece por [Como cadastrar produtos e categorias](como-cadastrar-produtos-e-categorias.md) e [Como cadastrar adicionais](como-cadastrar-adicionais.md).
 * Pense na ordem pelo que você mais vende: o que quer destacar vai primeiro.
 
 {% hint style="info" %}
@@ -70,9 +70,9 @@ Se mesmo assim a ordem não mudar, fale com o suporte e já envie um print da te
 
 ## Próximos passos
 
-* [Como cadastrar produtos e categorias](/broken/pages/3829a46fbb62224fd182ae929616d343d4d584c4)
-* [Como cadastrar adicionais](/broken/pages/ac7e9bc990c54ab009f482852f90a079f3174d9b)
-* [Como cadastrar pizza](/broken/pages/4821deabc8fe23b43fb4890c1e4b11f3af3ec56c)
+* [Como cadastrar produtos e categorias](como-cadastrar-produtos-e-categorias.md)
+* [Como cadastrar adicionais](como-cadastrar-adicionais.md)
+* [Como cadastrar pizza](como-cadastrar-pizza.md)
 
 ***
 

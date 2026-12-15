@@ -6,7 +6,7 @@ A taxa de serviço é o percentual que a casa acrescenta à conta do cliente, co
 
 ## Antes de começar
 
-* A mesa ou comanda já precisa estar aberta, com os itens lançados: [Como usar mesa](/broken/pages/934bd2d4cd475998f5b1b96d7afbc8ba0e9db1c8) e [Como usar comanda](/broken/pages/18db51766ba1e74801720066c482b042d707265f).
+* A mesa ou comanda já precisa estar aberta, com os itens lançados: [Como usar mesa](como-usar-mesa.md) e [Como usar comanda](como-usar-comanda.md).
 * Saiba o **percentual** que a sua casa cobra: o campo da taxa abre vazio, sem percentual preenchido, e você informa o valor na hora.
 * A taxa é tratada **antes** de pagar. Confira a conta com o cliente antes de ir para o **PAGAR**.
 
@@ -43,7 +43,7 @@ Ainda no botão **Conta**, você pode:
 
 ### 6. Receba o pagamento
 
-Com a conta conferida, clique em **PAGAR** e receba como em [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94). Na tela de pagamento, o campo **Taxa de serviço** mostra o valor da taxa que entrou no total.
+Com a conta conferida, clique em **PAGAR** e receba como em [Como receber o pagamento](como-receber-o-pagamento.md). Na tela de pagamento, o campo **Taxa de serviço** mostra o valor da taxa que entrou no total.
 
 ## Como saber que deu certo
 
@@ -57,17 +57,17 @@ Confira, nesta ordem:
 
 * **A taxa não entrou no total?** Confira se você clicou em **Sim**, informou o **% da taxa** e clicou em **Salvar**.
 * **O percentual está errado?** Volte ao botão **Conta**, ajuste o **% da taxa** e salve de novo, antes de pagar.
-* **O cliente pediu para retirar depois de pagar?** A taxa se retira antes do pagamento, no botão **Conta**. Venda já paga não se altera: o caminho é [cancelar a venda](/broken/pages/69a77b251a15214365d270e7a66121dd19813d9b) e lançar de novo.
+* **O cliente pediu para retirar depois de pagar?** A taxa se retira antes do pagamento, no botão **Conta**. Venda já paga não se altera: o caminho é [cancelar a venda](como-cancelar-uma-venda.md) e lançar de novo.
 * **O total apareceu estranho?** Confira o valor na tela de pagamento, em **Valor total do pedido**, **Taxa de serviço** e **Valor em aberto**, antes de receber.
 
 Se mesmo assim não resolver, fale com o suporte e já envie um print da tela do botão **Conta** com a taxa visível. Isso agiliza muito a análise. Não envie sua senha.
 
 ## Próximos passos
 
-* [Como usar mesa](/broken/pages/934bd2d4cd475998f5b1b96d7afbc8ba0e9db1c8)
-* [Como usar comanda](/broken/pages/18db51766ba1e74801720066c482b042d707265f)
-* [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94)
-* [Como cancelar uma venda](/broken/pages/69a77b251a15214365d270e7a66121dd19813d9b)
+* [Como usar mesa](como-usar-mesa.md)
+* [Como usar comanda](como-usar-comanda.md)
+* [Como receber o pagamento](como-receber-o-pagamento.md)
+* [Como cancelar uma venda](como-cancelar-uma-venda.md)
 
 ***
 

@@ -7,8 +7,8 @@ Etapa é a pergunta de escolha que aparece ao montar o pedido, como "Quer algum 
 ## Antes de começar
 
 * Você precisa entrar com o **usuário administrador** do Simpliza.
-* A **categoria** e o **produto** já precisam estar cadastrados: [Como cadastrar produtos e categorias](/broken/pages/3829a46fbb62224fd182ae929616d343d4d584c4).
-* Os **adicionais** e as **observações** que serão opções já precisam estar cadastrados e vinculados à categoria do produto: [Como cadastrar adicionais](/broken/pages/ac7e9bc990c54ab009f482852f90a079f3174d9b) e [Como cadastrar observações](/broken/pages/2f92b76635bf6a12bb5a26c1b334490b5c347bc3). Na etapa, as opções mostradas são as vinculadas à categoria do produto.
+* A **categoria** e o **produto** já precisam estar cadastrados: [Como cadastrar produtos e categorias](como-cadastrar-produtos-e-categorias.md).
+* Os **adicionais** e as **observações** que serão opções já precisam estar cadastrados e vinculados à categoria do produto: [Como cadastrar adicionais](como-cadastrar-adicionais.md) e [Como cadastrar observações](como-cadastrar-observacoes.md). Na etapa, as opções mostradas são as vinculadas à categoria do produto.
 * Defina a **pergunta** da etapa e as quantidades mínima e máxima de escolha.
 
 {% hint style="info" %}
@@ -89,10 +89,10 @@ Se mesmo assim a etapa não aparecer, fale com o suporte e já envie um print da
 
 ## Próximos passos
 
-* [Como cadastrar adicionais](/broken/pages/ac7e9bc990c54ab009f482852f90a079f3174d9b)
-* [Como cadastrar observações](/broken/pages/2f92b76635bf6a12bb5a26c1b334490b5c347bc3)
-* [Como cadastrar produtos e categorias](/broken/pages/3829a46fbb62224fd182ae929616d343d4d584c4)
-* [Como ordenar categorias, itens e adicionais](/broken/pages/81a75fe5efaabffef4b8f88a91347e2f7345b2e1)
+* [Como cadastrar adicionais](como-cadastrar-adicionais.md)
+* [Como cadastrar observações](como-cadastrar-observacoes.md)
+* [Como cadastrar produtos e categorias](como-cadastrar-produtos-e-categorias.md)
+* [Como ordenar categorias, itens e adicionais](como-ordenar-categorias-itens-e-adicionais.md)
 
 ***
 

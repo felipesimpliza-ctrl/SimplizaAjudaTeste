@@ -6,7 +6,7 @@ O módulo Mesa controla o consumo por mesa: você abre a mesa, lança os itens d
 
 ## Antes de começar
 
-* O caixa precisa estar aberto e os produtos cadastrados: [Como cadastrar produtos e categorias](/broken/pages/9e047a8d01d13c8907d7207e4b0f9dd0cbc4289f).
+* O caixa precisa estar aberto e os produtos cadastrados: [Como cadastrar produtos e categorias](../cardapioeprodutos/como-cadastrar-produtos-e-categorias.md).
 * Saiba quantas pessoas vão ocupar a mesa: o sistema pede essa quantidade ao abrir.
 
 ## Passo a passo
@@ -38,7 +38,7 @@ A mesa abre mostrando o número da mesa, a quantidade de pessoas, **Cliente**, a
 
 ### 4. Lance os itens
 
-Lance como no balcão: clique na categoria e no produto; se o produto tiver etapa, responda a pergunta e clique em **Finalizar**: [Como fazer uma venda no balcão](/broken/pages/4707bedf9b773c40925072fa743c118847cbeec1). O **Total a pagar** vai somando durante a refeição.
+Lance como no balcão: clique na categoria e no produto; se o produto tiver etapa, responda a pergunta e clique em **Finalizar**: [Como fazer uma venda no balcão](como-fazer-venda-no-balcao.md). O **Total a pagar** vai somando durante a refeição.
 
 {% hint style="info" %}
 Mesa com **"!"** no mapa indica que algum item ainda não foi impresso para a produção. Abra a mesa e envie o item pelo botão da impressora.
@@ -47,18 +47,18 @@ Mesa com **"!"** no mapa indica que algum item ainda não foi impresso para a pr
 ### 5. Transfira ou vincule, se precisar
 
 * **Transferência:** envia produto ou pedido de uma mesa para outra, por exemplo quando o cliente troca de mesa.
-* **Vínculos:** assimila uma comanda à mesa, juntando o consumo da comanda na conta da mesa: [Como usar comanda](/broken/pages/18db51766ba1e74801720066c482b042d707265f).
+* **Vínculos:** assimila uma comanda à mesa, juntando o consumo da comanda na conta da mesa: [Como usar comanda](como-usar-comanda.md).
 
 ### 6. Feche a conta
 
 Confira os itens e o **Total a pagar** e clique no botão **Conta**. É nele que você:
 
-* **Adiciona ou retira a taxa de serviço**, em **Adicionar taxa Sim/Não**: [Como cobrar taxa de serviço](/broken/pages/11ad3fdeaad7a1eb8f7f967e8b3d7cb4c0d00e5e).
+* **Adiciona ou retira a taxa de serviço**, em **Adicionar taxa Sim/Não**: [Como cobrar taxa de serviço](como-cobrar-taxa-de-servico.md).
 * **Aplica desconto** na conta, em reais ou percentual.
 * **Divide a conta por pessoas**, informando em quantas pessoas dividir.
 * **Imprime a conta** para o cliente conferir, com **Imprimir Conta**, **Imprimir e Bloquear** ou **Bloquear mesa** para travar novos lançamentos enquanto ele confere.
 
-Depois clique em **PAGAR** e receba como em [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94). Com o pagamento confirmado, a mesa volta a ficar **Livre** no mapa.
+Depois clique em **PAGAR** e receba como em [Como receber o pagamento](como-receber-o-pagamento.md). Com o pagamento confirmado, a mesa volta a ficar **Livre** no mapa.
 
 <figure><img src="../.gitbook/assets/pdv-mesa-conta-taxa (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -83,10 +83,10 @@ Se mesmo assim não resolver, fale com o suporte e já envie um print do mapa de
 
 ## Próximos passos
 
-* [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94)
-* [Como usar comanda](/broken/pages/18db51766ba1e74801720066c482b042d707265f)
-* [Como fazer uma venda no balcão](/broken/pages/4707bedf9b773c40925072fa743c118847cbeec1)
-* [Como cobrar taxa de serviço](/broken/pages/11ad3fdeaad7a1eb8f7f967e8b3d7cb4c0d00e5e)
+* [Como receber o pagamento](como-receber-o-pagamento.md)
+* [Como usar comanda](como-usar-comanda.md)
+* [Como fazer uma venda no balcão](como-fazer-venda-no-balcao.md)
+* [Como cobrar taxa de serviço](como-cobrar-taxa-de-servico.md)
 
 ***
 

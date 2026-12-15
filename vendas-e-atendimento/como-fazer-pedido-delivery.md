@@ -6,7 +6,7 @@ O pedido delivery é lançado no módulo Delivery: você identifica o cliente pe
 
 ## Antes de começar
 
-* O caixa precisa estar aberto e os produtos cadastrados: [Como cadastrar produtos e categorias](/broken/pages/9e047a8d01d13c8907d7207e4b0f9dd0cbc4289f).
+* O caixa precisa estar aberto e os produtos cadastrados: [Como cadastrar produtos e categorias](../cardapioeprodutos/como-cadastrar-produtos-e-categorias.md).
 * Tenha o **telefone** do cliente e o endereço de entrega completo: logradouro, número e bairro são obrigatórios no cadastro, junto com a taxa de entrega.
 
 ## Passo a passo
@@ -37,7 +37,7 @@ No delivery não há o botão **Identificar venda** do balcão: o cliente é sem
 
 ### 4. Lance os itens
 
-Lance como no balcão: clique na categoria e no produto; se o produto tiver etapa, responda a pergunta e clique em **Finalizar**: [Como fazer uma venda no balcão](/broken/pages/4707bedf9b773c40925072fa743c118847cbeec1). Confira a **Taxa de entrega** do cadastro do cliente: é ela que entra no **Total a pagar** junto com os itens — taxa zerada não soma nada.
+Lance como no balcão: clique na categoria e no produto; se o produto tiver etapa, responda a pergunta e clique em **Finalizar**: [Como fazer uma venda no balcão](como-fazer-venda-no-balcao.md). Confira a **Taxa de entrega** do cadastro do cliente: é ela que entra no **Total a pagar** junto com os itens — taxa zerada não soma nada.
 
 ### 5. Envie para a produção
 
@@ -59,7 +59,7 @@ Sem entregador cadastrado, a janela **Adicionar entregador** abre sem nenhuma op
 
 ### 7. Receba o pagamento
 
-Clique em **PAGAR** e receba como em [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94). Pedido pago é encerrado e sai da lista. Para acompanhar os pedidos abertos, use os filtros **Abertos**, **Em produção** e **Em trânsito**, a busca **Procurar pedido** e o botão **Histórico** do pedido.
+Clique em **PAGAR** e receba como em [Como receber o pagamento](como-receber-o-pagamento.md). Pedido pago é encerrado e sai da lista. Para acompanhar os pedidos abertos, use os filtros **Abertos**, **Em produção** e **Em trânsito**, a busca **Procurar pedido** e o botão **Histórico** do pedido.
 
 ## Como saber que deu certo
 
@@ -82,10 +82,10 @@ Se mesmo assim não resolver, fale com o suporte e já envie um print da tela do
 
 ## Próximos passos
 
-* [Como receber o pagamento](/broken/pages/ec7b2597a4207a1f30f881ee118e6e0b57e96e94)
-* [Como fazer uma venda no balcão](/broken/pages/4707bedf9b773c40925072fa743c118847cbeec1)
-* [Como usar comanda](/broken/pages/18db51766ba1e74801720066c482b042d707265f)
-* [Como usar mesa](/broken/pages/934bd2d4cd475998f5b1b96d7afbc8ba0e9db1c8)
+* [Como receber o pagamento](como-receber-o-pagamento.md)
+* [Como fazer uma venda no balcão](como-fazer-venda-no-balcao.md)
+* [Como usar comanda](como-usar-comanda.md)
+* [Como usar mesa](como-usar-mesa.md)
 
 ***
 

@@ -6,7 +6,7 @@ A tela de pagamento é onde você recebe o valor do pedido: escolhe a forma de p
 
 ## Antes de começar
 
-* O pedido já precisa estar lançado, com os itens e o total conferidos: [Como fazer uma venda no balcão](/broken/pages/4707bedf9b773c40925072fa743c118847cbeec1).
+* O pedido já precisa estar lançado, com os itens e o total conferidos: [Como fazer uma venda no balcão](como-fazer-venda-no-balcao.md).
 * Saiba como o cliente vai pagar: dinheiro, cartão ou PIX. Dá para combinar formas de pagamento no mesmo pedido, como explicado abaixo.
 
 ## Passo a passo
@@ -98,11 +98,11 @@ Se mesmo assim não resolver, fale com o suporte e já envie um print da tela de
 
 ## Próximos passos
 
-* [Como fazer uma venda no balcão](/broken/pages/4707bedf9b773c40925072fa743c118847cbeec1)
-* [Como usar comanda](/broken/pages/18db51766ba1e74801720066c482b042d707265f)
-* [Como usar mesa](/broken/pages/934bd2d4cd475998f5b1b96d7afbc8ba0e9db1c8)
-* [Como fazer um pedido delivery](/broken/pages/1e57a5bb70221e812bd7c0fd2672a0aa4b85f345)
-* [Como cancelar uma venda](/broken/pages/69a77b251a15214365d270e7a66121dd19813d9b)
+* [Como fazer uma venda no balcão](como-fazer-venda-no-balcao.md)
+* [Como usar comanda](como-usar-comanda.md)
+* [Como usar mesa](como-usar-mesa.md)
+* [Como fazer um pedido delivery](como-fazer-pedido-delivery.md)
+* [Como cancelar uma venda](como-cancelar-uma-venda.md)
 
 ***
 
