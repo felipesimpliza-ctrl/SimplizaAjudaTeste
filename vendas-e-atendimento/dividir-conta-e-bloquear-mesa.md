@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Dividir conta e bloquear mesa
 
 O Simpliza possui funções para imprimir a conta, dividir o valor pelo número de pessoas e bloquear uma mesa.

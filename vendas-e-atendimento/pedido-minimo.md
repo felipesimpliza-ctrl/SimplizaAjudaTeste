@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Configurar pedido mínimo no site de pedidos
 
 Use esta configuração para definir um valor mínimo para pedidos feitos pelo site de pedidos.

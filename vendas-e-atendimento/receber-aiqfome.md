@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Receber pedido do Aiqfome
 
 A Central atual possui um procedimento específico para recebimento de pedidos do Aiqfome no Simpliza.

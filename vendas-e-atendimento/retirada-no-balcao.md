@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Retirada no balcão
 
 O módulo Delivery permite registrar vendas para retirada no balcão.

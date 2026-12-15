@@ -2,6 +2,8 @@
 description: >-
   Neste guia, você aprenderá como criar categorias e cadastrar produtos no
   sistema.
+hidden: true
+noIndex: true
 layout:
   width: default
   title:

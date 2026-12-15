@@ -3,6 +3,8 @@ description: >-
   O módulo de venda Balcão é indicado para atendimentos rápidos, nos quais o
   cliente realiza o pedido e efetua o pagamento logo em seguida, sem a
   necessidade de utilizar uma mesa ou comanda.
+hidden: true
+noIndex: true
 ---
 
 # Como Realizar Vendas no Modulo Balcão

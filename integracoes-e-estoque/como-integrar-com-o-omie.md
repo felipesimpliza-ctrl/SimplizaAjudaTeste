@@ -66,7 +66,7 @@ Adicional sincronizado não aparece no caixa sozinho:
 
 1. No administrativo, clique em **Cardápio** e depois em **Adicionais**.
 2. Edite cada adicional e marque as categorias de produtos em que ele deve ficar disponível.
-3. Salve. Por exemplo, marcando a categoria Lanches, todos os lanches passam a ter aquele adicional para lançar. Veja também [Como cadastrar adicionais](../cardapioeprodutos/como-cadastrar-adicionais-1.md).
+3. Salve. Por exemplo, marcando a categoria Lanches, todos os lanches passam a ter aquele adicional para lançar. Veja também [Como cadastrar adicionais](../cardapioeprodutos/como-cadastrar-adicionais.md).
 
 ## Como saber que deu certo
 

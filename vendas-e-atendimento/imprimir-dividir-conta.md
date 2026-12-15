@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Imprimir a conta e dividir pelo número de pessoas
 
 1. Abra a comanda.

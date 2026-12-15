@@ -33,7 +33,7 @@ O adicional é cadastrado como produto, com um detalhe que o identifica:
 1. Repita o cadastro do produto: família, descrição, marcação de cupom fiscal e NCM configurado.
 2. Na aba **Características**, inclua uma característica com nome **Tipo** e conteúdo **Adicional**, exatamente assim, com a primeira letra maiúscula nos dois.
 3. Clique em **Salvar** e sincronize no Simpliza.
-4. Depois de sincronizar, libere o adicional no caixa: em **Cardápio > Adicionais**, edite cada adicional e marque as categorias em que ele fica disponível. Sem isso, ele não aparece ao lançar. Veja [Como cadastrar adicionais](../cardapioeprodutos/como-cadastrar-adicionais-1.md).
+4. Depois de sincronizar, libere o adicional no caixa: em **Cardápio > Adicionais**, edite cada adicional e marque as categorias em que ele fica disponível. Sem isso, ele não aparece ao lançar. Veja [Como cadastrar adicionais](../cardapioeprodutos/como-cadastrar-adicionais.md).
 
 ### 3. Taxas de entrega e de serviço: obrigatórias para a venda sincronizar
 

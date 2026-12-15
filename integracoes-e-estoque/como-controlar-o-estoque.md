@@ -28,7 +28,7 @@ Cadastre primeiro as matérias-primas e itens de revenda que você quer controla
 4. Na composição do produto, selecione cada insumo e informe a **quantidade que deve baixar** a cada venda. Por exemplo: pão **1**, carne **0,180** e queijo **1**.
 5. Salve o insumo e depois salve o produto.
 
-Na composição você confere, por insumo: quantidade de consumo, quantidade em estoque, preço de custo e estoque mínimo. Adicional também pode consumir insumo: edite o adicional e selecione os insumos dele da mesma forma. [Veja Como cadastrar adicionais](../cardapioeprodutos/como-cadastrar-adicionais-1.md).
+Na composição você confere, por insumo: quantidade de consumo, quantidade em estoque, preço de custo e estoque mínimo. Adicional também pode consumir insumo: edite o adicional e selecione os insumos dele da mesma forma. [Veja Como cadastrar adicionais](../cardapioeprodutos/como-cadastrar-adicionais.md).
 
 #### 3. Alimente o estoque com movimentações
 

@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Cancelar uma venda
 
 Use esta operação para cancelar uma venda já registrada, respeitando as permissões configuradas para o usuário.

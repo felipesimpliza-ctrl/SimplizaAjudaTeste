@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Cadastrar taxa de entrega por raio
 
 Configure diferentes taxas de entrega com base na distância em quilômetros.

@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Indisponibilizar um produto no Cardápio Digital
 
 Quando um produto estiver temporariamente indisponível, você pode removê-lo da disponibilidade do Cardápio Digital sem excluir o cadastro.

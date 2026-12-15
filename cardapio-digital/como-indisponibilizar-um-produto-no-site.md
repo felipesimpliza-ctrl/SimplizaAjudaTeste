@@ -42,7 +42,7 @@ Confira, nesta ordem:
 * **Salvou depois de mudar?** Mudar a seleção sem clicar em **Salvar** não vale.
 * **Mudou a seleção certa?** O site é a seleção **site de pedidos** / **Site | Cardápio Digital**. Mudar só **tablet**, **garçom** ou **qrcode na mesa** não tira o produto do site.
 * **Editou o produto certo?** Se houver produtos com nomes parecidos em categorias diferentes, confira a categoria e o nome antes de salvar.
-* **É um sabor de pizza?** O sabor tem uma seleção única de disponibilidade, **site | cardápio digital/QRCode**: mudar ela afeta o site e o QR Code juntos. Veja [Como cadastrar pizza](../cardapioeprodutos/como-cadastrar-pizza-1.md).
+* **É um sabor de pizza?** O sabor tem uma seleção única de disponibilidade, **site | cardápio digital/QRCode**: mudar ela afeta o site e o QR Code juntos. Veja [Como cadastrar pizza](../cardapioeprodutos/como-cadastrar-pizza.md).
 * **Quer tirar a categoria inteira?** A categoria também tem as suas seleções de disponibilidade em **Cardápio > Categorias**. Confira as seleções da categoria e dos produtos dela: [Como cadastrar produtos e categorias](../cardapioeprodutos/como-cadastrar-produtos-e-categorias.md).
 * **Atualizou a página do site?** Recarregue o link do site como cliente antes de concluir que não funcionou.
 

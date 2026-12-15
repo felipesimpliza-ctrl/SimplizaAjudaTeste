@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Alterar a identificação da mesa ou comanda pelo aplicativo do Garçom
 
 1. Acesse o usuário de Garçom.

@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Habilitar ou desabilitar formas de recebimento no Cardápio Digital
 
 Use esta configuração para definir quais formas de recebimento estarão disponíveis no site de pedidos.

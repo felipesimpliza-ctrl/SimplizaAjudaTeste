@@ -48,7 +48,7 @@ São dois salvamentos: o do insumo na composição e o do produto. Se fechar sem
 1. Clique em **Cardápio** e depois em **Adicionais**.
 2. Identifique o adicional e clique em **editar**.
 3. Em **Selecione os insumos**, escolha o insumo e informe quanto baixa quando o cliente pede aquele adicional.
-4. Salve o adicional. Veja também [Como cadastrar adicionais](../cardapioeprodutos/como-cadastrar-adicionais-1.md).
+4. Salve o adicional. Veja também [Como cadastrar adicionais](../cardapioeprodutos/como-cadastrar-adicionais.md).
 
 #### 4. Confira a composição
 

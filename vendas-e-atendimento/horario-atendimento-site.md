@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Configurar o horário de atendimento do site de pedidos
 
 Defina os horários em que o site de pedidos deve aceitar pedidos.
