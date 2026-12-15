@@ -23,7 +23,7 @@ Acesse [pdvsimpliza.com.br](https://pdvsimpliza.com.br/) e entre com os dados de
 
 ### 2. Abra a tela de adicionais
 
-<figure><img src="../.gitbook/assets/image (19).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/adicional-teste-preenchido (1).png" alt=""><figcaption></figcaption></figure>
 
 No menu, clique em **Cardápio** e depois em **Adicionais**.
 
